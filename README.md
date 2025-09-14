@@ -9,7 +9,7 @@
 
 ---
 
-## A) 交互应用（推荐）：Streamlit 版（含瀑布图）
+### A) 交互应用（推荐）：Streamlit 版（含瀑布图）
 
 spectrum_analyzer_app.py
 
@@ -36,7 +36,7 @@ streamlit run spectrum_analyzer_app.py
 
 ---
 
-## B) 最小依赖：纯 Matplotlib 动画版
+### B) 最小依赖：纯 Matplotlib 动画版
 
 若不想装 Streamlit，也可跑一个最小实时谱线动画：
 
